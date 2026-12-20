@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="22" viewBox="0 0 1200 22" fill="none">
+  <style>
+    @keyframes glide { 0% { transform: translateX(-60px); opacity: 0; } 12% { opacity: 1; } 88% { opacity: 1; } 100% { transform: translateX(1200px); opacity: 0; } }
+    .packet { animation: glide 6s linear infinite; }
+  </style>
+  <line x1="0" y1="11" x2="1200" y2="11" stroke="#21262d" stroke-width="1"/>
+  <path d="M 80 7 V 15 M 200 8 V 14 M 320 7 V 15 M 440 8 V 14 M 560 7 V 15 M 640 7 V 15 M 760 8 V 14 M 880 7 V 15 M 1000 8 V 14 M 1120 7 V 15" stroke="#30363d" stroke-width="1"/>
+  <polygon points="600,5 606,11 600,17 594,11" fill="#0d1117" stroke="#3fb950" stroke-width="1.2"/>
+  <rect class="packet" x="0" y="9.5" width="48" height="3" rx="1.5" fill="#3fb950"/>
+</svg>

@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" fill="none">
+  <style>
+    .mono { font-family: ui-monospace, 'SFMono-Regular', 'JetBrains Mono', 'Fira Code', Menlo, Monaco, Consolas, monospace; }
+    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+    @keyframes scan { 0% { transform: translateY(-40px); opacity: 0; } 12% { opacity: 0.14; } 88% { opacity: 0.14; } 100% { transform: translateY(340px); opacity: 0; } }
+    @keyframes dash { to { stroke-dashoffset: -120; } }
+    .cursor { animation: blink 1.05s step-end infinite; }
+    .led { animation: pulse 2.2s ease-in-out infinite; }
+    .scanline { animation: scan 7s linear infinite; }
+    .wave { stroke-dasharray: 60 12; animation: dash 5s linear infinite; }
+  </style>
+
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#161b22" stroke-width="1"/>
+    </pattern>
+    <clipPath id="frame">
+      <rect x="0" y="0" width="1200" height="320" rx="10"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <!-- Obsidian matte chassis -->
+    <rect width="1200" height="320" fill="#090c10"/>
+    <rect width="1200" height="320" fill="url(#grid)"/>
+
+    <!-- Subtle radar scanline -->
+    <rect class="scanline" x="0" y="0" width="1200" height="2" fill="#3fb950"/>
+
+    <!-- Top chassis bar -->
+    <rect x="0" y="0" width="1200" height="38" fill="#0d1117"/>
+    <line x1="0" y1="38" x2="1200" y2="38" stroke="#21262d" stroke-width="1"/>
+
+    <!-- Status LED + title -->
+    <circle class="led" cx="26" cy="19" r="4.5" fill="#3fb950"/>
+    <text x="40" y="23" class="mono" font-size="11.5" font-weight="600" fill="#3fb950" letter-spacing="1.4">LIVE</text>
+    <text x="84" y="23" class="mono" font-size="11.5" fill="#6e7681" letter-spacing="1.2">// PRITPATEL2412.SYS · OSS + AI SYSTEMS</text>
+
+    <!-- Top right metadata -->
+    <text x="1174" y="23" text-anchor="end" class="mono" font-size="11" fill="#6e7681" letter-spacing="1">REV 2026.12 · ANAND, IN (IST) · CHARUSAT CSE '27</text>
+
+    <!-- Left corner crosshair reticles -->
+    <path d="M 22 60 L 22 50 L 34 50" stroke="#3fb950" stroke-width="1.5"/>
+    <path d="M 22 288 L 22 298 L 34 298" stroke="#3fb950" stroke-width="1.5"/>
+    <path d="M 1178 60 L 1178 50 L 1166 50" stroke="#3fb950" stroke-width="1.5"/>
+    <path d="M 1178 288 L 1178 298 L 1166 298" stroke="#3fb950" stroke-width="1.5"/>
+
+    <!-- Eyebrow tag -->
+    <rect x="44" y="66" width="234" height="22" rx="3" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+    <text x="56" y="81" class="mono" font-size="10.5" fill="#d29922" letter-spacing="1.3">UNIT-01 // OPEN TO ROLES</text>
+
+    <!-- Main display wordmark (crisp monochrome + phosphor wire offset) -->
+    <text x="47" y="159" class="mono" font-size="68" font-weight="800" fill="none" stroke="#1f6f36" stroke-width="1.5" letter-spacing="6">PRIT PATEL</text>
+    <text x="44" y="156" class="mono" font-size="68" font-weight="800" fill="#e6edf3" letter-spacing="6">PRIT PATEL</text>
+
+    <!-- Crisp underline ticks -->
+    <line x1="44" y1="173" x2="660" y2="173" stroke="#30363d" stroke-width="1"/>
+    <line x1="44" y1="173" x2="176" y2="173" stroke="#3fb950" stroke-width="2"/>
+    <circle cx="182" cy="173" r="2" fill="#3fb950"/>
+
+    <!-- Terminal readout lines -->
+    <text x="44" y="206" class="mono" font-size="14" fill="#3fb950">$</text>
+    <text x="60" y="206" class="mono" font-size="14" fill="#8b949e">whoami</text>
+    <text x="130" y="206" class="mono" font-size="14" fill="#e6edf3">AI Product Builder · Full-Stack Engineer · OSS Contributor</text>
+
+    <text x="44" y="232" class="mono" font-size="14" fill="#3fb950">$</text>
+    <text x="60" y="232" class="mono" font-size="14" fill="#8b949e">ship</text>
+    <text x="112" y="232" class="mono" font-size="14" fill="#c9d1d9">--agents --security --backend --zero-to-prod</text>
+    <rect class="cursor" x="492" y="219" width="8.5" height="15" fill="#3fb950"/>
+
+    <!-- Bottom-left schematic oscilloscope trace -->
+    <path d="M 44 274 L 180 274 L 196 260 L 210 288 L 226 254 L 240 284 L 254 274 L 360 274 L 372 266 L 382 282 L 392 274 L 660 274" stroke="#21262d" stroke-width="1.5" fill="none"/>
+    <path class="wave" d="M 44 274 L 180 274 L 196 260 L 210 288 L 226 254 L 240 284 L 254 274 L 360 274 L 372 266 L 382 282 L 392 274 L 660 274" stroke="#3fb950" stroke-width="1.5" fill="none" opacity="0.85"/>
+    <text x="44" y="294" class="mono" font-size="9.5" fill="#484f58" letter-spacing="1.2">SIG: STEADY · PR_MERGE_PIPELINE=NOMINAL · NO_GRADIENTS_ATTACHED</text>
+
+    <!-- Vertical dashed divider -->
+    <line x1="744" y1="54" x2="744" y2="294" stroke="#30363d" stroke-width="1" stroke-dasharray="4 4"/>
+
+    <!-- Right telemetry console box -->
+    <rect x="772" y="58" width="386" height="232" rx="6" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+    <line x1="772" y1="88" x2="1158" y2="88" stroke="#21262d" stroke-width="1"/>
+    <text x="790" y="77" class="mono" font-size="11" font-weight="700" fill="#e6edf3" letter-spacing="1.4">TELEMETRY // VERIFIED</text>
+    <text x="1140" y="77" text-anchor="end" class="mono" font-size="10" fill="#3fb950" letter-spacing="1">GITHUB API</text>
+
+    <!-- Telemetry rows -->
+    <text x="790" y="116" class="mono" font-size="12" fill="#8b949e">MERGED OSS PRs</text>
+    <text x="1140" y="116" text-anchor="end" class="mono" font-size="12.5" font-weight="700" fill="#3fb950">18 EXT</text>
+    <line x1="790" y1="126" x2="1140" y2="126" stroke="#161b22" stroke-width="1"/>
+
+    <text x="790" y="146" class="mono" font-size="12" fill="#8b949e">OPEN PR QUEUE</text>
+    <text x="1140" y="146" text-anchor="end" class="mono" font-size="12.5" font-weight="700" fill="#d29922">17 ACTIVE</text>
+    <line x1="790" y1="156" x2="1140" y2="156" stroke="#161b22" stroke-width="1"/>
+
+    <text x="790" y="176" class="mono" font-size="12" fill="#8b949e">MERGED REPO REACH</text>
+    <text x="1140" y="176" text-anchor="end" class="mono" font-size="12.5" font-weight="700" fill="#e6edf3">93.8K★</text>
+    <line x1="790" y1="186" x2="1140" y2="186" stroke="#161b22" stroke-width="1"/>
+
+    <text x="790" y="206" class="mono" font-size="12" fill="#8b949e">PUBLIC REPOS</text>
+    <text x="1140" y="206" text-anchor="end" class="mono" font-size="12.5" font-weight="700" fill="#e6edf3">96</text>
+    <line x1="790" y1="216" x2="1140" y2="216" stroke="#161b22" stroke-width="1"/>
+
+    <text x="790" y="236" class="mono" font-size="12" fill="#8b949e">LEETCODE SOLVED</text>
+    <text x="1140" y="236" text-anchor="end" class="mono" font-size="12.5" font-weight="700" fill="#e6edf3">400+</text>
+    <line x1="790" y1="246" x2="1140" y2="246" stroke="#161b22" stroke-width="1"/>
+
+    <text x="790" y="266" class="mono" font-size="12" fill="#8b949e">ACADEMIC GPA</text>
+    <text x="1140" y="266" text-anchor="end" class="mono" font-size="12.5" font-weight="700" fill="#e6edf3">9.71 / 10.00</text>
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="0.5" y="0.5" width="1199" height="319" rx="10" stroke="#30363d" stroke-width="1"/>
+</svg>

@@ -1,205 +1,148 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=190&section=header&text=Prit%20Patel&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=AI%20Product%20Builder%20%C2%B7%20Full-Stack%20Engineer%20%C2%B7%20Open-Source%20Contributor&descSize=16&descAlignY=58&descAlign=50&animation=fadeIn" />
+<img width="100%" src="./assets/hero.svg" alt="Prit Patel — AI Product Builder, Full-Stack Engineer, OSS Contributor" />
 
-<a href="https://github.com/pritpatel2412">
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=A78BFA&center=true&vCenter=true&width=760&lines=Building+AI-native+products+from+zero+to+production;Shipping+agentic+AI%2C+full-stack+systems+and+developer+tools;Open-source+contributor+%7C+AI+%26+backend+engineering" />
-</a>
+<br/>
 
-<br/><br/>
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-6D28D9?style=for-the-badge&logo=vercel&logoColor=white)](https://pritfolio.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prit-patel-904272307)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pritptl2412@gmail.com)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/prit__2412/)
-
-![Status](https://img.shields.io/badge/Status-Open%20to%20Opportunities-22C55E?style=flat-square)
-![Location](https://img.shields.io/badge/Based%20in-Gujarat%2C%20India-7C3AED?style=flat-square&logo=googlemaps&logoColor=white)
-![Followers](https://img.shields.io/github/followers/pritpatel2412?label=Followers&style=flat-square&color=7C3AED)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-pritfolio.vercel.app-0d1117?style=flat-square&logo=vercel&logoColor=e6edf3&labelColor=161b22)](https://pritfolio.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-in%2Fprit--patel-0d1117?style=flat-square&logo=linkedin&logoColor=e6edf3&labelColor=161b22)](https://www.linkedin.com/in/prit-patel-904272307)
+[![Email](https://img.shields.io/badge/EMAIL-pritptl2412%40gmail.com-0d1117?style=flat-square&logo=gmail&logoColor=e6edf3&labelColor=161b22)](mailto:pritptl2412@gmail.com)
+[![LeetCode](https://img.shields.io/badge/LEETCODE-400%2B%20solved-0d1117?style=flat-square&logo=leetcode&logoColor=d29922&labelColor=161b22)](https://leetcode.com/u/prit__2412/)
+[![Status](https://img.shields.io/badge/STATUS-OPEN%20TO%20ROLES-0d1117?style=flat-square&labelColor=161b22&color=3fb950)](mailto:pritptl2412@gmail.com)
 
 </div>
 
----
+<img width="100%" src="./assets/divider.svg" alt="" />
 
-## About
+### `// 01 · ABOUT`
 
-I'm a CSE student at **CHARUSAT University** (GPA **9.71/10**, graduating 2027) and an AI product builder. In 2026 alone I've worked across **agentic AI, full-stack engineering and data science** with production systems, open-source projects and deployed products.
+CSE undergrad at **CHARUSAT University** (**9.71 / 10**, graduating 2027) building **agentic AI systems, security tooling, and production backends**. Most days I'm either shipping zero-to-one products or reading unfamiliar codebases, reproducing real bugs, and sending upstream pull requests with tests.
 
-<table>
-<tr>
-<td width="33%" valign="top">
-
-**Agents & RAG**<br/>
-<sub>LLM agents with tool use, state and fallbacks. Search, retrieval and research pipelines.</sub>
-
-</td>
-<td width="33%" valign="top">
-
-**Full-Stack Products**<br/>
-<sub>FastAPI and Node backends, React and Next.js frontends, shipped and deployed.</sub>
-
-</td>
-<td width="33%" valign="top">
-
-**Developer Tooling**<br/>
-<sub>APIs, SDKs, MCP servers and security tools that other developers build on.</sub>
-
-</td>
-</tr>
-</table>
-
----
-
-## Tech Stack
-
-| | |
-|:--|:--|
-| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) |
-| **AI / ML** | ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white) ![HuggingFace](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black) |
-| **Backend** | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) |
-| **Frontend** | ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) |
-| **Data** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) |
-| **Infra** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white) ![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) |
-
----
-
-## Featured Projects
-
-| Project | What it does | Built with | Links |
-|:--|:--|:--|:--|
-| **SearchMind API**<br/>AI-native search platform | Search API for LLM agents and RAG: multi-provider search fallback, content extraction with Playwright for JS pages, crawling and deep research. | FastAPI · Python · Playwright · RAG | [Repo](https://github.com/pritpatel2412/searchmind-api) |
-| **Self-Maintaining APIs**<br/>In development | An agent that turns an API provider's breaking-change or model-deprecation notice into a tested pull request: detects the change, finds affected code and proposes verified fixes. | AI agents · AST · GitHub Actions | [Repo](https://github.com/pritpatel2412/self-maintaining-apis) |
-| **RedForge**<br/>Red-team orchestration | AI-driven platform that automates adversarial security testing: models attacker reasoning, generates targeted scenarios and orchestrates scanning and reporting. | LangChain · FastAPI · React | [Repo](https://github.com/pritpatel2412/RedForge) |
-| **ReadAloud**<br/>Private TTS | On-device multilingual text-to-speech in 31 languages. Inference runs in the browser via ONNX and WebGPU, so text never leaves the device. | React · ONNX · WebGPU | [Repo](https://github.com/pritpatel2412/ReadAloud) |
-| **CodeGuard**<br/>PR security review | Scores every pull request for risk and finds vulnerabilities with GPT-4o. Supports Policy-as-Prompt rules (`.codeguard.yml`) and cross-file taint analysis. | Node.js · GPT-4o · AST | [Repo](https://github.com/pritpatel2412/CodeGuard) |
-| **ARIA**<br/>Research agents | Multi-agent web research: decomposes a query, runs parallel Playwright browser agents, compares page snapshots and synthesizes a cited report. | FastAPI · LangChain · Playwright | [Repo](https://github.com/pritpatel2412/aria) |
-
-**Also built:** [KemLang](https://github.com/pritpatel2412/kemlang) (a Gujarati-inspired language with interpreter, CLI and web playground) · ProctorX (in-browser proctoring at 30 fps with MediaPipe face tracking) · [DriftFix](https://github.com/pritpatel2412/DriftFix) (developer-tooling platform)
-
----
-
-## Open-source contributions
-
-Selected fixes I've contributed across open-source projects.
-
-| Project | Contribution | Impact |
+| `01 // AGENTS & RAG` | `02 // SECURITY & OSS` | `03 // FULL-STACK SYSTEMS` |
 |:--|:--|:--|
-| [**OpenMausBot**](https://github.com/milind-soni/OpenMausBot/pull/6842) | Preserved model routing for continuations and made provider-aware fast-model selection safer | Russian follow-up prompts stay on the configured model and invalid cross-provider substitutions are prevented |
-| [**OpenMausBot**](https://github.com/milind-soni/OpenMausBot/pull/6546) | Restored secret redaction after persisted-state reloads and enforced redaction at output boundaries | Sensitive values are removed from logs, audit records, replies and error payloads, including encoded variants |
-| [**OpenMausBot**](https://github.com/milind-soni/OpenMausBot/pull/6547) | Added characterization tests and architecture documentation for team cloud-send authorization | Pinned the outer refusal and move-scope gate to prevent future route refactors from exposing downstream handlers |
-| [**StayChat Backend**](https://github.com/Staychat-AI/StayChat-Backend/pull/7) | Added namespaced Meta template collections, approvals and tenant-safe retrieval APIs | Added sequential default and hotel-approved templates while enforcing strict approval and isolation rules |
-| [**StayChat Bot**](https://github.com/Staychat-AI/StayChat-Bot/pull/24) | Fixed database selection, batched booking backfills and cross-platform test encoding | Repaired live panel totals and made operational tooling reliable across MongoDB and Windows environments |
+| Tool-using LLM workflows with state, routing, and fallbacks. Search, retrieval, and multi-agent pipelines. | Authz checks, secret redaction, fail-closed scanners, and responsible private disclosures across public repos. | FastAPI and Node backends, React/Next.js frontends, Playwright automation, deployed and maintained end to end. |
 
----
+<img width="100%" src="./assets/divider.svg" alt="" />
 
-## Experience
+### `// 02 · OPEN-SOURCE FOOTPRINT`
 
-<table>
-<tr>
-<td width="22%" valign="top"><b>Jun 2026<br/>– Present</b></td>
-<td valign="top">
+<img width="100%" src="./assets/oss-radar.svg" alt="Open-source footprint across cognee, OpenMausBot, LEANN, MoviePilot, and crossnote" />
 
-**AI Developer Intern** · StayChat AI<br/>
-<sub>WhatsApp-native booking agents for hotels</sub>
+> **18 external PRs merged** · **17 active PRs in review** · **2 private security advisories submitted responsibly**
 
-- Build conversational agents that handle hotel bookings and guest communication end to end
-- Design agentic workflows with tool use, state management and fallback handling
-- Integrate hotel PMS APIs for real-time availability and reservations
-- Develop prompt frameworks for hospitality-specific conversation flows
+#### Merged Upstream Highlights
 
-`LangChain` `FastAPI` `WhatsApp API` `Agentic AI`
+| Repository | Stars | PR | Change |
+|:--|--:|:--|:--|
+| [**topoteretes/cognee**](https://github.com/topoteretes/cognee) | `34.1k` | [`#3457`](https://github.com/topoteretes/cognee/pull/3457) | `fix(graph)` — added missing `is_empty` method to `NeptuneGraphDB` |
+| [**milind-soni/OpenMausBot**](https://github.com/milind-soni/OpenMausBot) | `32.9k` | [`#7535`](https://github.com/milind-soni/OpenMausBot/pull/7535) | `fix(secrets)` — retained open cards across turns and resumed each saved secret |
+| [**milind-soni/OpenMausBot**](https://github.com/milind-soni/OpenMausBot) | `32.9k` | [`#7339`](https://github.com/milind-soni/OpenMausBot/pull/7339) | `fix(rooms)` — included connected-apps prompt in room member turns |
+| [**milind-soni/OpenMausBot**](https://github.com/milind-soni/OpenMausBot) | `32.9k` | [`#6842`](https://github.com/milind-soni/OpenMausBot/pull/6842) | `fix(routing)` — preserved configured route for continuations and unshared providers |
+| [**milind-soni/OpenMausBot**](https://github.com/milind-soni/OpenMausBot) | `32.9k` | [`#6546`](https://github.com/milind-soni/OpenMausBot/pull/6546) | `fix(connector)` — restored secret redaction on load and enforced redaction at output boundaries |
+| [**milind-soni/OpenMausBot**](https://github.com/milind-soni/OpenMausBot) | `32.9k` | [`#6547`](https://github.com/milind-soni/OpenMausBot/pull/6547) | `test(cloud-send)` — pinned team-refusal and move-scope wrapper behavior |
+| [**StarTrail-org/LEANN**](https://github.com/StarTrail-org/LEANN) | `13.9k` | [`#379`](https://github.com/StarTrail-org/LEANN/pull/379) | `feat(core)` — made OpenAI & MLX embedding progress bars conditional on build mode |
+| [**StarTrail-org/LEANN**](https://github.com/StarTrail-org/LEANN) | `13.9k` | [`#378`](https://github.com/StarTrail-org/LEANN/pull/378) | `docs` — fixed README documentation typo |
+| [**jxxghp/MoviePilot**](https://github.com/jxxghp/MoviePilot) | `12.3k` | [`#7996`](https://github.com/jxxghp/MoviePilot/pull/7996) | `fix(auth)` — blocked unauthorized public agent inference in manual admission mode (`14/14` CI green) |
+| [**shd101wyy/crossnote**](https://github.com/shd101wyy/crossnote) | `574` | [`#726`](https://github.com/shd101wyy/crossnote/pull/726) | `fix(ebook)` — awaited removal of downloaded images inside `finally` before resolving export |
 
-</td>
-</tr>
-<tr>
-<td width="22%" valign="top"><b>May 2026<br/>– Jul 2026</b></td>
-<td valign="top">
+<details>
+<summary><b><code>[+]</code> View remaining 8 merged external PRs (hackathons & collaborations)</b></summary>
 
-**Data Science Intern** · Elevance Skills<br/>
-<sub>Generative image modelling</sub>
+<br/>
 
-- Independently built a text-to-image generator running a GAN model from Hugging Face locally
+| Repository | PR | Change |
+|:--|--:|:--|
+| [**tejaspatel2255/Meta-Global-AI-Developer-Hackathon**](https://github.com/tejaspatel2255/Meta-Global-AI-Developer-Hackathon) | [`#1`](https://github.com/tejaspatel2255/Meta-Global-AI-Developer-Hackathon/pull/1) [`#2`](https://github.com/tejaspatel2255/Meta-Global-AI-Developer-Hackathon/pull/2) [`#3`](https://github.com/tejaspatel2255/Meta-Global-AI-Developer-Hackathon/pull/3) | Deterministic geometry engine, SOP compiler with lint retry loop, and session runner core |
+| [**Vandan-726/Odoo-X-Team-Error-404-**](https://github.com/Vandan-726/Odoo-X-Team-Error-404-) | [`#1`](https://github.com/Vandan-726/Odoo-X-Team-Error-404-/pull/1) [`#2`](https://github.com/Vandan-726/Odoo-X-Team-Error-404-/pull/2) [`#4`](https://github.com/Vandan-726/Odoo-X-Team-Error-404-/pull/4) | AI predictive diagnostics (Groq API), QR asset generation/scanning, light theme & UI polish |
+| [**Vandan-726/Kyren**](https://github.com/Vandan-726/Kyren) | [`#1`](https://github.com/Vandan-726/Kyren/pull/1) | Sarvam AI voice integration fix and multi-language end-to-end support |
+| [**PatelPritPiyushbhai/Royal-Threads**](https://github.com/PatelPritPiyushbhai/Royal-Threads) | [`#1`](https://github.com/PatelPritPiyushbhai/Royal-Threads/pull/1) | AdSense components and integration |
 
-`Python` `Hugging Face` `GAN`
+</details>
 
-</td>
-</tr>
-<tr>
-<td width="22%" valign="top"><b>Apr 2026<br/>– Jun 2026</b></td>
-<td valign="top">
+<details>
+<summary><b><code>[~]</code> View 17 open PRs currently in review</b></summary>
 
-**Full Stack Developer** · Horizon Tech X<br/>
-<sub>Product engineering</sub>
+<br/>
 
-- Built **RedForge**, an AI red-team orchestration platform, from scratch
-- Worked on backend services for other company projects
+| Repository | Stars | PR | Summary |
+|:--|--:|:--|:--|
+| [**thesysdev/openui**](https://github.com/thesysdev/openui) | `24.6k` | [`#2026`](https://github.com/thesysdev/openui/pull/2026) [`#2027`](https://github.com/thesysdev/openui/pull/2027) | Flattened nested `:has()` in Card styles · rejected date-only inputs in `FormatDate` time/datetime |
+| [**livekit/agents**](https://github.com/livekit/agents) | `15.9k` | [`#9359`](https://github.com/livekit/agents/pull/9359) | Kept `GetDOBTask(include_time=True)` open to ask for birth time when confirmation is off |
+| [**openstatusHQ/openstatus**](https://github.com/openstatusHQ/openstatus) | `9.3k` | [`#3314`](https://github.com/openstatusHQ/openstatus/pull/3314) | Unsubscribed orphaned subscribers on component removal *(draft)* |
+| [**BuilderIO/micro-agent**](https://github.com/BuilderIO/micro-agent) | `4.3k` | [`#92`](https://github.com/BuilderIO/micro-agent/pull/92) | Handled OpenAI legacy model shutdown migration |
+| [**cisco-ai-defense/skill-scanner**](https://github.com/cisco-ai-defense/skill-scanner) | `2.9k` | [`#375`](https://github.com/cisco-ai-defense/skill-scanner/pull/375) [`#376`](https://github.com/cisco-ai-defense/skill-scanner/pull/376) [`#377`](https://github.com/cisco-ai-defense/skill-scanner/pull/377) | Fail-closed AI Defense verdicts · active `.git/hooks` & config scanning · URL-keyword bypass fix |
+| [**tinyfish-io/tinyfish-cookbook**](https://github.com/tinyfish-io/tinyfish-cookbook) | `2.4k` | [`#219`](https://github.com/tinyfish-io/tinyfish-cookbook/pull/219) | Added `saas-launch-radar` autonomous SaaS pricing intelligence recipe |
+| [**tinyfish-io/bigset-oss**](https://github.com/tinyfish-io/bigset-oss) | `1.7k` | [`#133`](https://github.com/tinyfish-io/bigset-oss/pull/133) [`#130`](https://github.com/tinyfish-io/bigset-oss/pull/130) [`#123`](https://github.com/tinyfish-io/bigset-oss/pull/123) | OpenRouter `maxTokens` cap · per-cell source provenance · `runStats` pagination |
+| [**lastmile-ai/aiconfig**](https://github.com/lastmile-ai/aiconfig) | `1.1k` | [`#1569`](https://github.com/lastmile-ai/aiconfig/pull/1569) | Handled OpenAI legacy model shutdown migration |
+| [**cedya77/aiometadata**](https://github.com/cedya77/aiometadata) | `600` | [`#991`](https://github.com/cedya77/aiometadata/pull/991) | Mapped IMDb episode IDs when TVDB/TMDB season splits differ *(draft)* |
+| [**bolna-ai/build-with-bolna**](https://github.com/bolna-ai/build-with-bolna) | — | [`#19`](https://github.com/bolna-ai/build-with-bolna/pull/19) | Added Kavach to community directory |
+| [**tejaspatel2255/Microsoft-crisisswarm**](https://github.com/tejaspatel2255/Microsoft-crisisswarm) | — | [`#1`](https://github.com/tejaspatel2255/Microsoft-crisisswarm/pull/1) [`#2`](https://github.com/tejaspatel2255/Microsoft-crisisswarm/pull/2) | Crisis replay mode, what-if optimizer, verifier agent, and UI |
 
-`Python` `FastAPI` `LangChain` `PostgreSQL` `React`
+</details>
 
-</td>
-</tr>
-</table>
+<img width="100%" src="./assets/divider.svg" alt="" />
 
----
+### `// 03 · FEATURED SYSTEMS`
 
-## By the Numbers
+| System | Purpose | Stack |
+|:--|:--|:--|
+| [**SearchMind API**](https://github.com/pritpatel2412/SearchMind-API) | Open-source Tavily alternative for AI agents — multi-provider search fallback, Playwright JS extraction, topological site mapping, schema-validated extraction, stateful sessions, and deep research | `Python` `FastAPI` `Playwright` `RAG` |
+| [**RedForge**](https://github.com/pritpatel2412/RedForge) | Autonomous security orchestration platform running 11 parallel HTTP probing modules, correlating multi-stage attack chains, and generating remediation code | `TypeScript` `FastAPI` `LangChain` `React` |
+| [**CodeGuard**](https://github.com/pritpatel2412/CodeGuard) | Automated PR risk analysis & security review using GPT-4o, Policy-as-Prompt rules (`.codeguard.yml`), cross-file taint checks, and auto-generated fix PRs | `TypeScript` `Node.js` `AST` `Webhooks` |
+| [**Blip**](https://github.com/pritpatel2412/Blip) | Local-first Windows desktop pixel pet that grows with your focus and summarizes what moved forward each night | `TypeScript` `Desktop` `Local-first` |
+| [**Self-Maintaining APIs**](https://github.com/pritpatel2412/self-maintaining-apis) | Agent that turns provider breaking-change / deprecation notices into tested pull requests via AST scanning and CI verification | `AI Agents` `AST` `GitHub Actions` |
+| [**ReadAloud**](https://github.com/pritpatel2412/ReadAloud) | On-device multilingual TTS across 31 languages using ONNX and WebGPU — text never leaves the browser | `React` `ONNX` `WebGPU` |
+| [**ARIA**](https://github.com/pritpatel2412/aria) | Multi-agent web research: decomposes queries, runs parallel Playwright agents, diffs snapshots, and synthesizes cited reports | `FastAPI` `LangChain` `Playwright` |
 
-<div align="center">
+<sub><b>Also shipped:</b> <a href="https://github.com/pritpatel2412/kemlang">KemLang</a> (Gujarati-inspired programming language + interpreter & playground) · <a href="https://github.com/pritpatel2412/DriftFix">DriftFix</a> (developer tooling) · <a href="https://github.com/pritpatel2412/Kavach">Kavach</a> · <a href="https://github.com/pritpatel2412/AgentMesh">AgentMesh</a> · <a href="https://github.com/pritpatel2412/talent-market-scout">talent-market-scout</a></sub>
 
-<table>
-<tr>
-<td align="center" width="25%"><h3>9.71</h3><sub>GPA / 10<br/>B.Tech CSE, 2027</sub></td>
-<td align="center" width="25%"><h3>400+</h3><sub>LeetCode problems<br/>DSA, DP, graphs</sub></td>
-<td align="center" width="25%"><h3>3</h3><sub>industry roles<br/>in 2026</sub></td>
-<td align="center" width="25%"><h3>50+</h3><sub>public repos<br/>AI, full-stack, security</sub></td>
-</tr>
-</table>
+<img width="100%" src="./assets/divider.svg" alt="" />
 
-![Pull Shark](https://img.shields.io/badge/GitHub-Pull%20Shark-7C3AED?style=flat-square&logo=github&logoColor=white)
-![GfG 160](https://img.shields.io/badge/GeeksforGeeks-160%20Day%20Challenge-2F8D46?style=flat-square&logo=geeksforgeeks&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-Solutions%20Architecture%20Simulation-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white)
-![IBM](https://img.shields.io/badge/IBM-Cybersecurity%20%7C%20DevOps-054ADA?style=flat-square&logo=ibm&logoColor=white)
-![Walmart](https://img.shields.io/badge/Walmart-Advanced%20Software%20Engineering-0071CE?style=flat-square&logo=walmart&logoColor=white)
-![HackerRank](https://img.shields.io/badge/HackerRank-Software%20Engineering-2EC866?style=flat-square&logo=hackerrank&logoColor=white)
+### `// 04 · EXPERIENCE`
 
-</div>
+| Period | Role | Highlights |
+|:--|:--|:--|
+| `Jun 2026 – Present` | **AI Developer Intern** · StayChat AI | WhatsApp-native hotel booking agents end to end · tool-use workflows, state & fallbacks · PMS API integrations · `LangChain` `FastAPI` |
+| `May 2026 – Jul 2026` | **Data Science Intern** · Elevance Skills | Independently built a local text-to-image generator powered by a Hugging Face GAN model · `Python` `GAN` |
+| `Apr 2026 – Jun 2026` | **Full Stack Developer** · Horizon Tech X | Built **RedForge** from scratch + backend services across company products · `Python` `FastAPI` `PostgreSQL` `React` |
 
----
+<img width="100%" src="./assets/divider.svg" alt="" />
 
-## GitHub Stats
+### `// 05 · STACK & CREDENTIALS`
 
-<div align="center">
-
-<img height="190" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=pritpatel2412&theme=dracula" />
-<img height="190" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=pritpatel2412&theme=dracula" />
-
-<img height="190" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=pritpatel2412&theme=dracula" />
-<img height="190" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=pritpatel2412&theme=dracula" />
-
-</div>
-
----
-
-## Currently
-
-```yaml
-building:   SearchMind API · Self-Maintaining APIs · StayChat AI agent pipelines
-learning:   Production LangGraph patterns · WebGPU inference · Distributed systems for AI APIs
-open_to:    AI/ML internships · Full-stack roles · Hackathons · Open-source collabs
+```text
+LANGUAGES   Python · TypeScript · JavaScript · Java · C++
+AI / AGENTS LangChain · LangGraph · OpenAI · Hugging Face · RAG · MCP · ONNX / WebGPU
+BACKEND     FastAPI · Node.js · Express · Playwright · PostgreSQL · Redis · MongoDB
+FRONTEND    React · Next.js · Tailwind CSS · Vite
+INFRA       Docker · AWS · Google Cloud · GitHub Actions · Git
 ```
 
----
+<sub>
+<code>Pull Shark</code> · <code>GfG 160 Day Challenge</code> · <code>AWS Solutions Architecture Simulation</code> · <code>IBM Cybersecurity &amp; DevOps</code> · <code>Walmart Advanced SWE</code> · <code>HackerRank SWE</code>
+</sub>
+
+<img width="100%" src="./assets/divider.svg" alt="" />
+
+### `// 06 · TELEMETRY`
 
 <div align="center">
 
-### Let's build something
+<img height="185" src="./profile-summary-card-output/github_dark/0-profile-details.svg" alt="Profile details" />
+<img height="185" src="./profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub stats" />
+<br/>
+<img height="185" src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" alt="Repos per language" />
+<img height="185" src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Most commit language" />
 
-I'm open to AI/ML internships, full-stack roles, and collaborations on agentic AI and developer tooling.
+</div>
 
-[![Email me](https://img.shields.io/badge/Email%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pritptl2412@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prit-patel-904272307)
-[![Portfolio](https://img.shields.io/badge/View%20Portfolio-6D28D9?style=for-the-badge&logo=vercel&logoColor=white)](https://pritfolio.vercel.app/)
+```yaml
+building:   SearchMind API · Blip · StayChat AI agent pipelines
+auditing:   Agent runtimes · authz boundaries · developer security tooling
+open_to:    AI/ML internships · Full-stack / Backend SWE · Open-source collabs
+response:   pritptl2412@gmail.com
+```
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=110&section=footer" />
-
+<div align="center">
+<sub><code>EOF // BUILT WITH STATIC SVG + NO GRADIENTS · AUTO-UPDATED DAILY VIA GITHUB ACTIONS</code></sub>
 </div>
