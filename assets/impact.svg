@@ -1,31 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="292" viewBox="0 0 1200 292" fill="none">
   <rect x="0.75" y="0.75" width="1198.5" height="290.5" rx="17.5" fill="#161614" stroke="#2d2d29" stroke-width="1.2"/>
 
-  <circle cx="65" cy="54" r="5" fill="#68b88c"/>
+  <circle cx="65" cy="54" r="5" fill="#7c98f0"/>
   <text x="82" y="62" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Times New Roman', serif" font-size="30" font-weight="500" fill="#f2efe9">Impact</text>
   <text x="58" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="16" fill="#a3a097">Numbers from my open-source and engineering work so far</text>
 
   <g>
     <rect x="58" y="116" width="259" height="142" rx="14" fill="#1b1b18" stroke="#242420" stroke-width="1.1"/>
-    <text x="84" y="168" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="40" font-weight="650" fill="#83cca4" letter-spacing="-1">26</text>
+    <text x="84" y="168" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="40" font-weight="650" fill="#8ea7f7" letter-spacing="-1">26</text>
     <text x="84" y="203" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#f2efe9">external PRs merged</text>
     <text x="84" y="232" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5" fill="#706e67">18 upstream &#xB7; 8 team</text>
   </g>
   <g>
     <rect x="333" y="116" width="259" height="142" rx="14" fill="#1b1b18" stroke="#242420" stroke-width="1.1"/>
-    <text x="359" y="168" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="40" font-weight="650" fill="#83cca4" letter-spacing="-1">95.8K+</text>
+    <text x="359" y="168" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="40" font-weight="650" fill="#8ea7f7" letter-spacing="-1">95.8K+</text>
     <text x="359" y="203" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#f2efe9">stars across merged repos</text>
     <text x="359" y="232" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5" fill="#706e67">cognee &#xB7; OpenMausBot &#xB7; LEANN</text>
   </g>
   <g>
     <rect x="608" y="116" width="259" height="142" rx="14" fill="#1b1b18" stroke="#242420" stroke-width="1.1"/>
-    <text x="634" y="168" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="40" font-weight="650" fill="#83cca4" letter-spacing="-1">29</text>
+    <text x="634" y="168" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="40" font-weight="650" fill="#8ea7f7" letter-spacing="-1">29</text>
     <text x="634" y="203" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#f2efe9">open PRs in review</text>
     <text x="634" y="232" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5" fill="#706e67">plus 2 private advisories</text>
   </g>
   <g>
     <rect x="883" y="116" width="259" height="142" rx="14" fill="#1b1b18" stroke="#242420" stroke-width="1.1"/>
-    <text x="909" y="168" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="40" font-weight="650" fill="#83cca4" letter-spacing="-1">9.71</text>
+    <text x="909" y="168" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="40" font-weight="650" fill="#8ea7f7" letter-spacing="-1">9.71</text>
     <text x="909" y="203" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#f2efe9">GPA &#xB7; CHARUSAT CSE &#x2019;27</text>
     <text x="909" y="232" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5" fill="#706e67">400+ LeetCode &#xB7; 107 repos</text>
   </g>
