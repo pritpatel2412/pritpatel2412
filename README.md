@@ -11,7 +11,7 @@
 
 <br/>
 
-<img width="100%" src="./assets/impact.svg" alt="Impact: 26 external PRs merged, 95.8K+ stars across merged repos, 29 open PRs, 9.71 GPA" />
+<img width="100%" src="./assets/impact.svg" alt="Impact: 26 external PRs merged, 95.8K+ stars across merged repos, 28 open PRs, 9.71 GPA" />
 
 </div>
 
@@ -33,7 +33,7 @@ Computer Science undergrad at **CHARUSAT University** (**9.71 / 10**, graduating
 
 <br/>
 
-> **18 upstream PRs merged** across **8 public repos** (`95,818★` combined) · **+8 team/hackathon PRs merged** (**26 external total**) · **1 additional fix landed on `main`** via [`pydantic/pydantic-ai#19127`](https://github.com/pydantic/pydantic-ai/pull/19127) crediting `@pritpatel2412` · **2 private security advisories** submitted responsibly to `thesysdev/openui`.
+> **18 upstream PRs merged** across **8 public repos** (`95,838★` combined) · **+8 team/hackathon PRs merged** (**26 external total**) · **1 additional fix landed on `main`** via [`pydantic/pydantic-ai#19127`](https://github.com/pydantic/pydantic-ai/pull/19127) crediting `@pritpatel2412` · **2 private security advisories** submitted responsibly to `thesysdev/openui`.
 
 #### Merged Upstream Pull Requests (18)
 
@@ -52,11 +52,11 @@ Computer Science undergrad at **CHARUSAT University** (**9.71 / 10**, graduating
 | [**bear/parsedatetime**](https://github.com/bear/parsedatetime) | `712` | [`#387`](https://github.com/bear/parsedatetime/pull/387) | Remove extra week from numeric week modifiers | `2026-12-24` |
 | [**bear/parsedatetime**](https://github.com/bear/parsedatetime) | `712` | [`#386`](https://github.com/bear/parsedatetime/pull/386) | Apply modifier sign to numeric year offsets | `2026-12-24` |
 | [**cedya77/aiometadata**](https://github.com/cedya77/aiometadata) | `606` | [`#1003`](https://github.com/cedya77/aiometadata/pull/1003) | fix(jellyfin): keep unreleased watchlist films in upcoming | `2026-12-24` |
-| [**shd101wyy/crossnote**](https://github.com/shd101wyy/crossnote) | `575` | [`#726`](https://github.com/shd101wyy/crossnote/pull/726) | fix(ebook): await removal of downloaded images in finally | `2026-12-20` |
-| [**Siddhant-K-code/agent-trace**](https://github.com/Siddhant-K-code/agent-trace) | `309` | [`#880`](https://github.com/Siddhant-K-code/agent-trace/pull/880) | feat(redact): redact SendGrid API keys (SG.*.*) | `2026-12-24` |
-| [**Siddhant-K-code/agent-trace**](https://github.com/Siddhant-K-code/agent-trace) | `309` | [`#868`](https://github.com/Siddhant-K-code/agent-trace/pull/868) | feat(redact): redact HashiCorp Vault tokens (hvs., hvb., hvr.) | `2026-12-24` |
-| [**Siddhant-K-code/agent-trace**](https://github.com/Siddhant-K-code/agent-trace) | `309` | [`#867`](https://github.com/Siddhant-K-code/agent-trace/pull/867) | feat(redact): redact temporary AWS access key IDs (ASIA*) | `2026-12-23` |
-| [**Siddhant-K-code/agent-trace**](https://github.com/Siddhant-K-code/agent-trace) | `309` | [`#866`](https://github.com/Siddhant-K-code/agent-trace/pull/866) | fix(sensitive-paths): match slash patterns against absolute paths and URIs | `2026-12-23` |
+| [**shd101wyy/crossnote**](https://github.com/shd101wyy/crossnote) | `576` | [`#726`](https://github.com/shd101wyy/crossnote/pull/726) | fix(ebook): await removal of downloaded images in finally | `2026-12-20` |
+| [**Siddhant-K-code/agent-trace**](https://github.com/Siddhant-K-code/agent-trace) | `310` | [`#880`](https://github.com/Siddhant-K-code/agent-trace/pull/880) | feat(redact): redact SendGrid API keys (SG.*.*) | `2026-12-24` |
+| [**Siddhant-K-code/agent-trace**](https://github.com/Siddhant-K-code/agent-trace) | `310` | [`#868`](https://github.com/Siddhant-K-code/agent-trace/pull/868) | feat(redact): redact HashiCorp Vault tokens (hvs., hvb., hvr.) | `2026-12-24` |
+| [**Siddhant-K-code/agent-trace**](https://github.com/Siddhant-K-code/agent-trace) | `310` | [`#867`](https://github.com/Siddhant-K-code/agent-trace/pull/867) | feat(redact): redact temporary AWS access key IDs (ASIA*) | `2026-12-23` |
+| [**Siddhant-K-code/agent-trace**](https://github.com/Siddhant-K-code/agent-trace) | `310` | [`#866`](https://github.com/Siddhant-K-code/agent-trace/pull/866) | fix(sensitive-paths): match slash patterns against absolute paths and URIs | `2026-12-23` |
 
 <details>
 <summary><b>Hackathon &amp; team merges (8)</b></summary>
@@ -73,14 +73,14 @@ Computer Science undergrad at **CHARUSAT University** (**9.71 / 10**, graduating
 </details>
 
 <details>
-<summary><b>Open PRs currently in review (29)</b></summary>
+<summary><b>Open PRs currently in review (28)</b></summary>
 
 <br/>
 
 | Repository | Stars | PRs | Count |
 |:--|--:|:--|--:|
 | [**milind-soni/OpenMausBot**](https://github.com/milind-soni/OpenMausBot) | `33.2k` | [`#10504`](https://github.com/milind-soni/OpenMausBot/pull/10504) [`#10507`](https://github.com/milind-soni/OpenMausBot/pull/10507) [`#10508`](https://github.com/milind-soni/OpenMausBot/pull/10508) | 3 |
-| [**thesysdev/openui**](https://github.com/thesysdev/openui) | `25.1k` | [`#2027`](https://github.com/thesysdev/openui/pull/2027) [`#2073`](https://github.com/thesysdev/openui/pull/2073) | 2 |
+| [**thesysdev/openui**](https://github.com/thesysdev/openui) | `25.2k` | [`#2027`](https://github.com/thesysdev/openui/pull/2027) [`#2073`](https://github.com/thesysdev/openui/pull/2073) | 2 |
 | [**pydantic/pydantic-ai**](https://github.com/pydantic/pydantic-ai) | `21.9k` | [`#19118`](https://github.com/pydantic/pydantic-ai/pull/19118) *(draft)* | 1 |
 | [**livekit/agents**](https://github.com/livekit/agents) | `16.0k` | [`#9359`](https://github.com/livekit/agents/pull/9359) | 1 |
 | [**openstatusHQ/openstatus**](https://github.com/openstatusHQ/openstatus) | `9.3k` | [`#3314`](https://github.com/openstatusHQ/openstatus/pull/3314) *(draft)* | 1 |
@@ -90,8 +90,7 @@ Computer Science undergrad at **CHARUSAT University** (**9.71 / 10**, graduating
 | [**tinyfish-io/bigset-oss**](https://github.com/tinyfish-io/bigset-oss) | `1.7k` | [`#123`](https://github.com/tinyfish-io/bigset-oss/pull/123) [`#130`](https://github.com/tinyfish-io/bigset-oss/pull/130) [`#133`](https://github.com/tinyfish-io/bigset-oss/pull/133) | 3 |
 | [**OpenHands/software-agent-sdk**](https://github.com/OpenHands/software-agent-sdk) | `1.6k` | [`#7689`](https://github.com/OpenHands/software-agent-sdk/pull/7689) *(draft)* [`#7692`](https://github.com/OpenHands/software-agent-sdk/pull/7692) *(draft)* [`#7693`](https://github.com/OpenHands/software-agent-sdk/pull/7693) *(draft)* | 3 |
 | [**lastmile-ai/aiconfig**](https://github.com/lastmile-ai/aiconfig) | `1.1k` | [`#1569`](https://github.com/lastmile-ai/aiconfig/pull/1569) | 1 |
-| [**cedya77/aiometadata**](https://github.com/cedya77/aiometadata) | `606` | [`#991`](https://github.com/cedya77/aiometadata/pull/991) *(draft)* | 1 |
-| [**shd101wyy/crossnote**](https://github.com/shd101wyy/crossnote) | `575` | [`#737`](https://github.com/shd101wyy/crossnote/pull/737) [`#738`](https://github.com/shd101wyy/crossnote/pull/738) | 2 |
+| [**shd101wyy/crossnote**](https://github.com/shd101wyy/crossnote) | `576` | [`#737`](https://github.com/shd101wyy/crossnote/pull/737) [`#738`](https://github.com/shd101wyy/crossnote/pull/738) | 2 |
 | [**NickMonrad/kernel-ai-assistant**](https://github.com/NickMonrad/kernel-ai-assistant) | `40` | [`#3154`](https://github.com/NickMonrad/kernel-ai-assistant/pull/3154) *(draft)* | 1 |
 | [**tejaspatel2255/Microsoft-crisisswarm**](https://github.com/tejaspatel2255/Microsoft-crisisswarm) | — | [`#1`](https://github.com/tejaspatel2255/Microsoft-crisisswarm/pull/1) [`#2`](https://github.com/tejaspatel2255/Microsoft-crisisswarm/pull/2) | 2 |
 | [**bolna-ai/build-with-bolna**](https://github.com/bolna-ai/build-with-bolna) | — | [`#19`](https://github.com/bolna-ai/build-with-bolna/pull/19) | 1 |
