@@ -11,7 +11,7 @@
 
 <br/>
 
-<img width="100%" src="./assets/impact.svg" alt="Impact: 26 external PRs merged, 95.8K+ stars across merged repos, 28 open PRs, 9.71 GPA" />
+<img width="100%" src="./assets/impact.svg" alt="Impact: 28 external PRs merged, 95.9K+ stars across merged repos, 26 open PRs, 9.71 GPA" />
 
 </div>
 
@@ -33,18 +33,20 @@ Computer Science undergrad at **CHARUSAT University** (**9.71 / 10**, graduating
 
 <br/>
 
-> **18 upstream PRs merged** across **8 public repos** (`95,838★` combined) · **+8 team/hackathon PRs merged** (**26 external total**) · **1 additional fix landed on `main`** via [`pydantic/pydantic-ai#19127`](https://github.com/pydantic/pydantic-ai/pull/19127) crediting `@pritpatel2412` · **2 private security advisories** submitted responsibly to `thesysdev/openui`.
+> **20 upstream PRs merged** across **8 public repos** (`95,868★` combined) · **+8 team/hackathon PRs merged** (**28 external total**) · **1 additional fix landed on `main`** via [`pydantic/pydantic-ai#19127`](https://github.com/pydantic/pydantic-ai/pull/19127) crediting `@pritpatel2412` · **2 private security advisories** submitted responsibly to `thesysdev/openui`.
 
-#### Merged Upstream Pull Requests (18)
+#### Merged Upstream Pull Requests (20)
 
 | Repository | Stars | PR | Change | Merged |
 |:--|--:|:--|:--|:--|
 | [**topoteretes/cognee**](https://github.com/topoteretes/cognee) | `34.2k` | [`#3457`](https://github.com/topoteretes/cognee/pull/3457) | fix(graph): add missing is_empty method to NeptuneGraphDB | `2026-07-17` |
-| [**milind-soni/OpenMausBot**](https://github.com/milind-soni/OpenMausBot) | `33.2k` | [`#7339`](https://github.com/milind-soni/OpenMausBot/pull/7339) | fix(rooms): include connected apps composio prompt in room member turns | `2026-11-29` |
-| [**milind-soni/OpenMausBot**](https://github.com/milind-soni/OpenMausBot) | `33.2k` | [`#7535`](https://github.com/milind-soni/OpenMausBot/pull/7535) | fix(secrets): retain open cards across turns and resume each saved secret | `2026-11-26` |
-| [**milind-soni/OpenMausBot**](https://github.com/milind-soni/OpenMausBot) | `33.2k` | [`#6842`](https://github.com/milind-soni/OpenMausBot/pull/6842) | fix(routing): preserve configured route for continuations and unshared providers | `2026-11-21` |
-| [**milind-soni/OpenMausBot**](https://github.com/milind-soni/OpenMausBot) | `33.2k` | [`#6546`](https://github.com/milind-soni/OpenMausBot/pull/6546) | fix(connector): restore secret redaction on load and redact at output boundary | `2026-11-20` |
-| [**milind-soni/OpenMausBot**](https://github.com/milind-soni/OpenMausBot) | `33.2k` | [`#6547`](https://github.com/milind-soni/OpenMausBot/pull/6547) | test(cloud-send): pin team-refusal/move-scope wrapper behavior | `2026-11-20` |
+| [**milind-soni/OpenMausBot**](https://github.com/milind-soni/OpenMausBot) | `33.3k` | [`#10504`](https://github.com/milind-soni/OpenMausBot/pull/10504) | fix(failover): restore idle threads after primary limit resets | `2026-12-25` |
+| [**milind-soni/OpenMausBot**](https://github.com/milind-soni/OpenMausBot) | `33.3k` | [`#10508`](https://github.com/milind-soni/OpenMausBot/pull/10508) | fix(cua): tolerate single health timeout and auto-restart on timeout | `2026-12-24` |
+| [**milind-soni/OpenMausBot**](https://github.com/milind-soni/OpenMausBot) | `33.3k` | [`#7339`](https://github.com/milind-soni/OpenMausBot/pull/7339) | fix(rooms): include connected apps composio prompt in room member turns | `2026-11-29` |
+| [**milind-soni/OpenMausBot**](https://github.com/milind-soni/OpenMausBot) | `33.3k` | [`#7535`](https://github.com/milind-soni/OpenMausBot/pull/7535) | fix(secrets): retain open cards across turns and resume each saved secret | `2026-11-26` |
+| [**milind-soni/OpenMausBot**](https://github.com/milind-soni/OpenMausBot) | `33.3k` | [`#6842`](https://github.com/milind-soni/OpenMausBot/pull/6842) | fix(routing): preserve configured route for continuations and unshared providers | `2026-11-21` |
+| [**milind-soni/OpenMausBot**](https://github.com/milind-soni/OpenMausBot) | `33.3k` | [`#6546`](https://github.com/milind-soni/OpenMausBot/pull/6546) | fix(connector): restore secret redaction on load and redact at output boundary | `2026-11-20` |
+| [**milind-soni/OpenMausBot**](https://github.com/milind-soni/OpenMausBot) | `33.3k` | [`#6547`](https://github.com/milind-soni/OpenMausBot/pull/6547) | test(cloud-send): pin team-refusal/move-scope wrapper behavior | `2026-11-20` |
 | [**StarTrail-org/LEANN**](https://github.com/StarTrail-org/LEANN) | `13.9k` | [`#379`](https://github.com/StarTrail-org/LEANN/pull/379) | feat(core): make openai and mlx embedding progress bars conditional on build mode | `2026-06-25` |
 | [**StarTrail-org/LEANN**](https://github.com/StarTrail-org/LEANN) | `13.9k` | [`#378`](https://github.com/StarTrail-org/LEANN/pull/378) | docs: Fix typo in README.md | `2026-06-24` |
 | [**jxxghp/MoviePilot**](https://github.com/jxxghp/MoviePilot) | `12.4k` | [`#8064`](https://github.com/jxxghp/MoviePilot/pull/8064) | fix(qbittorrent): confirm priority=0 readback before setting wanted files | `2026-12-24` |
@@ -73,14 +75,14 @@ Computer Science undergrad at **CHARUSAT University** (**9.71 / 10**, graduating
 </details>
 
 <details>
-<summary><b>Open PRs currently in review (28)</b></summary>
+<summary><b>Open PRs currently in review (26)</b></summary>
 
 <br/>
 
 | Repository | Stars | PRs | Count |
 |:--|--:|:--|--:|
-| [**milind-soni/OpenMausBot**](https://github.com/milind-soni/OpenMausBot) | `33.2k` | [`#10504`](https://github.com/milind-soni/OpenMausBot/pull/10504) [`#10507`](https://github.com/milind-soni/OpenMausBot/pull/10507) [`#10508`](https://github.com/milind-soni/OpenMausBot/pull/10508) | 3 |
-| [**thesysdev/openui**](https://github.com/thesysdev/openui) | `25.2k` | [`#2027`](https://github.com/thesysdev/openui/pull/2027) [`#2073`](https://github.com/thesysdev/openui/pull/2073) | 2 |
+| [**milind-soni/OpenMausBot**](https://github.com/milind-soni/OpenMausBot) | `33.3k` | [`#10507`](https://github.com/milind-soni/OpenMausBot/pull/10507) | 1 |
+| [**thesysdev/openui**](https://github.com/thesysdev/openui) | `25.3k` | [`#2027`](https://github.com/thesysdev/openui/pull/2027) [`#2073`](https://github.com/thesysdev/openui/pull/2073) | 2 |
 | [**pydantic/pydantic-ai**](https://github.com/pydantic/pydantic-ai) | `21.9k` | [`#19118`](https://github.com/pydantic/pydantic-ai/pull/19118) *(draft)* | 1 |
 | [**livekit/agents**](https://github.com/livekit/agents) | `16.0k` | [`#9359`](https://github.com/livekit/agents/pull/9359) | 1 |
 | [**openstatusHQ/openstatus**](https://github.com/openstatusHQ/openstatus) | `9.3k` | [`#3314`](https://github.com/openstatusHQ/openstatus/pull/3314) *(draft)* | 1 |

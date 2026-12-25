@@ -23,7 +23,7 @@
     <text x="58" y="203" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Times New Roman', serif" font-size="27" font-style="italic" fill="#8ea7f7">Builder, SearchMind API &amp; RedForge</text>
 
     <!-- Calm supporting line -->
-    <text x="58" y="233" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="16" fill="#a3a097">CHARUSAT CSE &#x2019;27 (9.71 GPA)  &#xB7;  26 external PRs merged across 95.8K+ starred repos</text>
+    <text x="58" y="233" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="16" fill="#a3a097">CHARUSAT CSE &#x2019;27 (9.71 GPA)  &#xB7;  28 external PRs merged across 95.9K+ starred repos</text>
 
     <!-- Contribution-field mosaic -->
     <rect x="33.7" y="258.0" width="23" height="23" rx="4" fill="#1f1f1d"/>
@@ -252,7 +252,7 @@
       <line x1="4" y1="6.6" x2="4" y2="11.4"/>
       <path d="M 6.6 4 C 11 4, 14 7, 14 11.4"/>
     </g>
-    <text x="529" y="355" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13.5" font-weight="500" fill="#f2efe9">18 upstream<tspan fill="#706e67"> &#xB7; </tspan><tspan fill="#8ea7f7">95.8K&#x2605;</tspan></text>
+    <text x="529" y="355" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13.5" font-weight="500" fill="#f2efe9">20 upstream<tspan fill="#706e67"> &#xB7; </tspan><tspan fill="#8ea7f7">95.9K&#x2605;</tspan></text>
   </g>
 
   <rect x="0.75" y="0.75" width="1198.5" height="454.5" rx="17.5" stroke="#2d2d29" stroke-width="1.2"/>

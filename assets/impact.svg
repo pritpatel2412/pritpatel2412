@@ -7,19 +7,19 @@
 
   <g>
     <rect x="58" y="116" width="259" height="142" rx="14" fill="#1b1b18" stroke="#242420" stroke-width="1.1"/>
-    <text x="84" y="168" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="40" font-weight="650" fill="#8ea7f7" letter-spacing="-1">26</text>
+    <text x="84" y="168" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="40" font-weight="650" fill="#8ea7f7" letter-spacing="-1">28</text>
     <text x="84" y="203" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#f2efe9">external PRs merged</text>
-    <text x="84" y="232" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5" fill="#706e67">18 upstream &#xB7; 8 team</text>
+    <text x="84" y="232" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5" fill="#706e67">20 upstream &#xB7; 8 team</text>
   </g>
   <g>
     <rect x="333" y="116" width="259" height="142" rx="14" fill="#1b1b18" stroke="#242420" stroke-width="1.1"/>
-    <text x="359" y="168" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="40" font-weight="650" fill="#8ea7f7" letter-spacing="-1">95.8K+</text>
+    <text x="359" y="168" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="40" font-weight="650" fill="#8ea7f7" letter-spacing="-1">95.9K+</text>
     <text x="359" y="203" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#f2efe9">stars across merged repos</text>
     <text x="359" y="232" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5" fill="#706e67">cognee &#xB7; OpenMausBot &#xB7; LEANN</text>
   </g>
   <g>
     <rect x="608" y="116" width="259" height="142" rx="14" fill="#1b1b18" stroke="#242420" stroke-width="1.1"/>
-    <text x="634" y="168" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="40" font-weight="650" fill="#8ea7f7" letter-spacing="-1">28</text>
+    <text x="634" y="168" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="40" font-weight="650" fill="#8ea7f7" letter-spacing="-1">26</text>
     <text x="634" y="203" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#f2efe9">open PRs in review</text>
     <text x="634" y="232" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5" fill="#706e67">plus 2 private advisories</text>
   </g>
@@ -27,6 +27,6 @@
     <rect x="883" y="116" width="259" height="142" rx="14" fill="#1b1b18" stroke="#242420" stroke-width="1.1"/>
     <text x="909" y="168" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="40" font-weight="650" fill="#8ea7f7" letter-spacing="-1">9.71</text>
     <text x="909" y="203" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#f2efe9">GPA &#xB7; CHARUSAT CSE &#x2019;27</text>
-    <text x="909" y="232" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5" fill="#706e67">400+ LeetCode &#xB7; 107 repos</text>
+    <text x="909" y="232" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5" fill="#706e67">400+ LeetCode &#xB7; 108 repos</text>
   </g>
 </svg>

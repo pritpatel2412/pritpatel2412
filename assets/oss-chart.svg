@@ -3,7 +3,7 @@
 
   <circle cx="65" cy="54" r="5" fill="#7c98f0"/>
   <text x="82" y="62" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Times New Roman', serif" font-size="30" font-weight="500" fill="#f2efe9">Upstream Reach</text>
-  <text x="58" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="16" fill="#a3a097">18 merged PRs across 8 public open-source repositories (log scale by stars)</text>
+  <text x="58" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="16" fill="#a3a097">20 merged PRs across 8 public open-source repositories (log scale by stars)</text>
   <line x1="58" y1="112" x2="1142" y2="112" stroke="#242420" stroke-width="1"/>
 
   <g>
@@ -11,7 +11,7 @@
     <text x="330" y="152" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#706e67">Python</text>
     <rect x="392" y="142" width="576" height="10" rx="5" fill="#23231f"/>
     <rect x="392" y="142" width="576.0" height="10" rx="5" fill="#556fb3"/>
-    <text x="1044" y="152" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" fill="#a3a097">34,159&#x2605;</text>
+    <text x="1044" y="152" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" fill="#a3a097">34,166&#x2605;</text>
     <rect x="1062" y="136" width="80" height="22" rx="11" fill="#1d2230" stroke="#303d5e" stroke-width="1"/>
     <text x="1102" y="151" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#8ea7f7">1 merged</text>
   </g>
@@ -20,16 +20,16 @@
     <text x="330" y="192" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#706e67">TypeScript</text>
     <rect x="392" y="182" width="576" height="10" rx="5" fill="#23231f"/>
     <rect x="392" y="182" width="574.5" height="10" rx="5" fill="#7c98f0"/>
-    <text x="1044" y="192" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" fill="#a3a097">33,242&#x2605;</text>
+    <text x="1044" y="192" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" fill="#a3a097">33,264&#x2605;</text>
     <rect x="1062" y="176" width="80" height="22" rx="11" fill="#1d2230" stroke="#303d5e" stroke-width="1"/>
-    <text x="1102" y="191" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#8ea7f7">5 merged</text>
+    <text x="1102" y="191" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#8ea7f7">7 merged</text>
   </g>
   <g>
     <text x="58" y="232" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="14" font-weight="500" fill="#f2efe9">StarTrail-org/LEANN</text>
     <text x="330" y="232" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#706e67">Python</text>
     <rect x="392" y="222" width="576" height="10" rx="5" fill="#23231f"/>
     <rect x="392" y="222" width="526.3" height="10" rx="5" fill="#7c98f0"/>
-    <text x="1044" y="232" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" fill="#a3a097">13,881&#x2605;</text>
+    <text x="1044" y="232" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" fill="#a3a097">13,882&#x2605;</text>
     <rect x="1062" y="216" width="80" height="22" rx="11" fill="#1d2230" stroke="#303d5e" stroke-width="1"/>
     <text x="1102" y="231" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#8ea7f7">2 merged</text>
   </g>
