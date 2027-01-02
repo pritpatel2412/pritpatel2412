@@ -11,7 +11,7 @@
 
 <br/>
 
-<img width="100%" src="./assets/impact.svg" alt="Impact: 32 external PRs merged, 96.7K+ stars across merged repos, 33 open PRs, 9.71 GPA" />
+<img width="100%" src="./assets/impact.svg" alt="Impact: 42 external PRs merged, 96.8K+ stars across merged repos, 34 open PRs, 9.71 GPA" />
 
 </div>
 
@@ -33,36 +33,91 @@ Computer Science undergrad at **CHARUSAT University** (**9.71 / 10**, graduating
 
 <br/>
 
-> **24 upstream PRs merged** across **9 public repos** (`96,658★` combined) · **+8 team/hackathon PRs merged** (**32 external total**) · **1 additional fix landed on `main`** via [`pydantic/pydantic-ai#19127`](https://github.com/pydantic/pydantic-ai/pull/19127) crediting `@pritpatel2412` · **2 private security advisories** submitted responsibly to `thesysdev/openui`.
+> **34 upstream PRs merged** across **9 public repos** (`96,824★` combined) · **+8 team/hackathon PRs merged** (**42 external total**) · **1 additional fix landed on `main`** via [`pydantic/pydantic-ai#19127`](https://github.com/pydantic/pydantic-ai/pull/19127) crediting `@pritpatel2412` · **4 private security advisories** submitted responsibly (2 to `thesysdev/openui`, 2 to `intelowlproject/IntelOwl`).
 
-#### Merged Upstream Pull Requests (24)
+#### Merged Summary by Repository (9 repos · 34 PRs)
 
-| Repository | Stars | PR | Change | Merged |
+| Repository | Stars | Merged | Key Work | Latest |
+|:--|--:|--:|:--|:--|
+| [**topoteretes/cognee**](https://github.com/topoteretes/cognee) | `34.4k` | [**1**](https://github.com/topoteretes/cognee/pulls?q=is%3Apr+is%3Amerged+author%3Apritpatel2412) | NeptuneGraphDB `is_empty` support | `2026-07-17` |
+| [**milind-soni/OpenMausBot**](https://github.com/milind-soni/OpenMausBot) | `33.9k` | [**14**](https://github.com/milind-soni/OpenMausBot/pulls?q=is%3Apr+is%3Amerged+author%3Apritpatel2412) | IPv6/metadata SSRF guards, OAuth renewal, MCP tool eviction & secret redaction | `2027-01-01` |
+| [**StarTrail-org/LEANN**](https://github.com/StarTrail-org/LEANN) | `13.9k` | [**2**](https://github.com/StarTrail-org/LEANN/pulls?q=is%3Apr+is%3Amerged+author%3Apritpatel2412) | Conditional OpenAI/MLX embedding progress bars & docs | `2026-06-25` |
+| [**jxxghp/MoviePilot**](https://github.com/jxxghp/MoviePilot) | `12.4k` | [**2**](https://github.com/jxxghp/MoviePilot/pulls?q=is%3Apr+is%3Amerged+author%3Apritpatel2412) | Unauthorized agent inference auth block & qBittorrent readback check | `2026-12-24` |
+| [**bear/parsedatetime**](https://github.com/bear/parsedatetime) | `713` | [**3**](https://github.com/bear/parsedatetime/pulls?q=is%3Apr+is%3Amerged+author%3Apritpatel2412) | Quadratic backtracking fix & numeric date/modifier offset accuracy | `2026-12-31` |
+| [**cedya77/aiometadata**](https://github.com/cedya77/aiometadata) | `621` | [**1**](https://github.com/cedya77/aiometadata/pulls?q=is%3Apr+is%3Amerged+author%3Apritpatel2412) | Keep unreleased Jellyfin watchlist films in upcoming | `2026-12-24` |
+| [**shd101wyy/crossnote**](https://github.com/shd101wyy/crossnote) | `578` | [**1**](https://github.com/shd101wyy/crossnote/pulls?q=is%3Apr+is%3Amerged+author%3Apritpatel2412) | Await temp image cleanup in ebook export `finally` | `2026-12-20` |
+| [**Siddhant-K-code/agent-trace**](https://github.com/Siddhant-K-code/agent-trace) | `322` | [**7**](https://github.com/Siddhant-K-code/agent-trace/pulls?q=is%3Apr+is%3Amerged+author%3Apritpatel2412) | SendGrid, Vault & AWS secret redaction, URI paths & UTC/duration validation | `2027-01-01` |
+| [**NickMonrad/kernel-ai-assistant**](https://github.com/NickMonrad/kernel-ai-assistant) | `40` | [**3**](https://github.com/NickMonrad/kernel-ai-assistant/pulls?q=is%3Apr+is%3Amerged+author%3Apritpatel2412) | Strip leaked `[System:]` tags, reminder alias keys & untitled chat filter | `2027-01-01` |
+
+#### Selected Highlights
+
+| Repo | Stars | PR | Change | Merged |
 |:--|--:|:--|:--|:--|
-| [**topoteretes/cognee**](https://github.com/topoteretes/cognee) | `34.3k` | [`#3457`](https://github.com/topoteretes/cognee/pull/3457) | fix(graph): add missing is_empty method to NeptuneGraphDB | `2026-07-17` |
-| [**milind-soni/OpenMausBot**](https://github.com/milind-soni/OpenMausBot) | `33.8k` | [`#11202`](https://github.com/milind-soni/OpenMausBot/pull/11202) | fix(mcp): protect core computer tools from budget eviction | `2026-12-30` |
-| [**milind-soni/OpenMausBot**](https://github.com/milind-soni/OpenMausBot) | `33.8k` | [`#11201`](https://github.com/milind-soni/OpenMausBot/pull/11201) | fix(coordinator): ignore NEEDS INPUT none with inline Default | `2026-12-30` |
-| [**milind-soni/OpenMausBot**](https://github.com/milind-soni/OpenMausBot) | `33.8k` | [`#10507`](https://github.com/milind-soni/OpenMausBot/pull/10507) | fix(mcp): renew OAuth bearer tokens during long turns | `2026-12-26` |
-| [**milind-soni/OpenMausBot**](https://github.com/milind-soni/OpenMausBot) | `33.8k` | [`#10504`](https://github.com/milind-soni/OpenMausBot/pull/10504) | fix(failover): restore idle threads after primary limit resets | `2026-12-25` |
-| [**milind-soni/OpenMausBot**](https://github.com/milind-soni/OpenMausBot) | `33.8k` | [`#10508`](https://github.com/milind-soni/OpenMausBot/pull/10508) | fix(cua): tolerate single health timeout and auto-restart on timeout | `2026-12-24` |
-| [**milind-soni/OpenMausBot**](https://github.com/milind-soni/OpenMausBot) | `33.8k` | [`#7339`](https://github.com/milind-soni/OpenMausBot/pull/7339) | fix(rooms): include connected apps composio prompt in room member turns | `2026-11-29` |
-| [**milind-soni/OpenMausBot**](https://github.com/milind-soni/OpenMausBot) | `33.8k` | [`#7535`](https://github.com/milind-soni/OpenMausBot/pull/7535) | fix(secrets): retain open cards across turns and resume each saved secret | `2026-11-26` |
-| [**milind-soni/OpenMausBot**](https://github.com/milind-soni/OpenMausBot) | `33.8k` | [`#6842`](https://github.com/milind-soni/OpenMausBot/pull/6842) | fix(routing): preserve configured route for continuations and unshared providers | `2026-11-21` |
-| [**milind-soni/OpenMausBot**](https://github.com/milind-soni/OpenMausBot) | `33.8k` | [`#6546`](https://github.com/milind-soni/OpenMausBot/pull/6546) | fix(connector): restore secret redaction on load and redact at output boundary | `2026-11-20` |
-| [**milind-soni/OpenMausBot**](https://github.com/milind-soni/OpenMausBot) | `33.8k` | [`#6547`](https://github.com/milind-soni/OpenMausBot/pull/6547) | test(cloud-send): pin team-refusal/move-scope wrapper behavior | `2026-11-20` |
-| [**StarTrail-org/LEANN**](https://github.com/StarTrail-org/LEANN) | `13.9k` | [`#379`](https://github.com/StarTrail-org/LEANN/pull/379) | feat(core): make openai and mlx embedding progress bars conditional on build mode | `2026-06-25` |
-| [**StarTrail-org/LEANN**](https://github.com/StarTrail-org/LEANN) | `13.9k` | [`#378`](https://github.com/StarTrail-org/LEANN/pull/378) | docs: Fix typo in README.md | `2026-06-24` |
-| [**jxxghp/MoviePilot**](https://github.com/jxxghp/MoviePilot) | `12.4k` | [`#8064`](https://github.com/jxxghp/MoviePilot/pull/8064) | fix(qbittorrent): confirm priority=0 readback before setting wanted files | `2026-12-24` |
-| [**jxxghp/MoviePilot**](https://github.com/jxxghp/MoviePilot) | `12.4k` | [`#7996`](https://github.com/jxxghp/MoviePilot/pull/7996) | fix(auth): block unauthorized public agent inference in manual mode | `2026-12-20` |
-| [**bear/parsedatetime**](https://github.com/bear/parsedatetime) | `713` | [`#387`](https://github.com/bear/parsedatetime/pull/387) | Remove extra week from numeric week modifiers | `2026-12-24` |
-| [**bear/parsedatetime**](https://github.com/bear/parsedatetime) | `713` | [`#386`](https://github.com/bear/parsedatetime/pull/386) | Apply modifier sign to numeric year offsets | `2026-12-24` |
-| [**cedya77/aiometadata**](https://github.com/cedya77/aiometadata) | `616` | [`#1003`](https://github.com/cedya77/aiometadata/pull/1003) | fix(jellyfin): keep unreleased watchlist films in upcoming | `2026-12-24` |
-| [**shd101wyy/crossnote**](https://github.com/shd101wyy/crossnote) | `578` | [`#726`](https://github.com/shd101wyy/crossnote/pull/726) | fix(ebook): await removal of downloaded images in finally | `2026-12-20` |
-| [**Siddhant-K-code/agent-trace**](https://github.com/Siddhant-K-code/agent-trace) | `322` | [`#880`](https://github.com/Siddhant-K-code/agent-trace/pull/880) | feat(redact): redact SendGrid API keys (SG.*.*) | `2026-12-24` |
-| [**Siddhant-K-code/agent-trace**](https://github.com/Siddhant-K-code/agent-trace) | `322` | [`#868`](https://github.com/Siddhant-K-code/agent-trace/pull/868) | feat(redact): redact HashiCorp Vault tokens (hvs., hvb., hvr.) | `2026-12-24` |
-| [**Siddhant-K-code/agent-trace**](https://github.com/Siddhant-K-code/agent-trace) | `322` | [`#867`](https://github.com/Siddhant-K-code/agent-trace/pull/867) | feat(redact): redact temporary AWS access key IDs (ASIA*) | `2026-12-23` |
-| [**Siddhant-K-code/agent-trace**](https://github.com/Siddhant-K-code/agent-trace) | `322` | [`#866`](https://github.com/Siddhant-K-code/agent-trace/pull/866) | fix(sensitive-paths): match slash patterns against absolute paths and URIs | `2026-12-23` |
-| [**NickMonrad/kernel-ai-assistant**](https://github.com/NickMonrad/kernel-ai-assistant) | `40` | [`#3154`](https://github.com/NickMonrad/kernel-ai-assistant/pull/3154) | fix(memory): exclude untitled chats from title search (#3151) | `2026-12-25` |
+| [**OpenMausBot**](https://github.com/milind-soni/OpenMausBot) | `33.9k` | [`#11353`](https://github.com/milind-soni/OpenMausBot/pull/11353) | fix(browser): block metadata and IPv6 transition ranges in `linkUrlRefusal` | `2027-01-01` |
+| [**OpenMausBot**](https://github.com/milind-soni/OpenMausBot) | `33.9k` | [`#11354`](https://github.com/milind-soni/OpenMausBot/pull/11354) | fix(cloud): recognize IPv6 transition and mapped loopback addresses in `addressHere` | `2027-01-01` |
+| [**OpenMausBot**](https://github.com/milind-soni/OpenMausBot) | `33.9k` | [`#11356`](https://github.com/milind-soni/OpenMausBot/pull/11356) | fix(cloud): reject unspecified and IPv6 transition hosts in `forbiddenTransferHost` | `2027-01-01` |
+| [**MoviePilot**](https://github.com/jxxghp/MoviePilot) | `12.4k` | [`#7996`](https://github.com/jxxghp/MoviePilot/pull/7996) | fix(auth): block unauthorized public agent inference in manual mode | `2026-12-20` |
+| [**OpenMausBot**](https://github.com/milind-soni/OpenMausBot) | `33.9k` | [`#10507`](https://github.com/milind-soni/OpenMausBot/pull/10507) | fix(mcp): renew OAuth bearer tokens during long turns | `2026-12-26` |
+| [**parsedatetime**](https://github.com/bear/parsedatetime) | `713` | [`#605`](https://github.com/bear/parsedatetime/pull/605) | Avoid quadratic whitespace backtracking in time range patterns | `2026-12-31` |
+| [**agent-trace**](https://github.com/Siddhant-K-code/agent-trace) | `322` | [`#1076`](https://github.com/Siddhant-K-code/agent-trace/pull/1076) | fix(lint): validate `--since` durations and parse UTC ISO dates | `2027-01-01` |
+| [**cognee**](https://github.com/topoteretes/cognee) | `34.4k` | [`#3457`](https://github.com/topoteretes/cognee/pull/3457) | fix(graph): add missing `is_empty` method to `NeptuneGraphDB` | `2026-07-17` |
+
+<details>
+<summary><b>Full merged upstream PR archive (34)</b></summary>
+
+**topoteretes/cognee** (`34.4k` · 1 merged)
+- [`#3457`](https://github.com/topoteretes/cognee/pull/3457) fix(graph): add missing is_empty method to NeptuneGraphDB (`2026-07-17`)
+
+**milind-soni/OpenMausBot** (`33.9k` · 14 merged)
+- [`#11356`](https://github.com/milind-soni/OpenMausBot/pull/11356) fix(cloud): reject unspecified and IPv6 transition hosts in forbiddenTransferHost (`2027-01-01`)
+- [`#11354`](https://github.com/milind-soni/OpenMausBot/pull/11354) fix(cloud): recognize IPv6 transition and mapped loopback addresses in addressHere (`2027-01-01`)
+- [`#11353`](https://github.com/milind-soni/OpenMausBot/pull/11353) fix(browser): block metadata and IPv6 transition ranges in linkUrlRefusal (`2027-01-01`)
+- [`#11274`](https://github.com/milind-soni/OpenMausBot/pull/11274) fix(pictures): avoid caching null or respawning per job on spawn failure (`2027-01-01`)
+- [`#11202`](https://github.com/milind-soni/OpenMausBot/pull/11202) fix(mcp): protect core computer tools from budget eviction (`2026-12-30`)
+- [`#11201`](https://github.com/milind-soni/OpenMausBot/pull/11201) fix(coordinator): ignore NEEDS INPUT none with inline Default (`2026-12-30`)
+- [`#10508`](https://github.com/milind-soni/OpenMausBot/pull/10508) fix(cua): tolerate single health timeout and auto-restart on timeout (`2026-12-24`)
+- [`#10507`](https://github.com/milind-soni/OpenMausBot/pull/10507) fix(mcp): renew OAuth bearer tokens during long turns (`2026-12-26`)
+- [`#10504`](https://github.com/milind-soni/OpenMausBot/pull/10504) fix(failover): restore idle threads after primary limit resets (`2026-12-25`)
+- [`#7535`](https://github.com/milind-soni/OpenMausBot/pull/7535) fix(secrets): retain open cards across turns and resume each saved secret (`2026-11-26`)
+- [`#7339`](https://github.com/milind-soni/OpenMausBot/pull/7339) fix(rooms): include connected apps composio prompt in room member turns (`2026-11-29`)
+- [`#6842`](https://github.com/milind-soni/OpenMausBot/pull/6842) fix(routing): preserve configured route for continuations and unshared providers (`2026-11-21`)
+- [`#6547`](https://github.com/milind-soni/OpenMausBot/pull/6547) test(cloud-send): pin team-refusal/move-scope wrapper behavior (`2026-11-20`)
+- [`#6546`](https://github.com/milind-soni/OpenMausBot/pull/6546) fix(connector): restore secret redaction on load and redact at output boundary (`2026-11-20`)
+
+**StarTrail-org/LEANN** (`13.9k` · 2 merged)
+- [`#379`](https://github.com/StarTrail-org/LEANN/pull/379) feat(core): make openai and mlx embedding progress bars conditional on build mode (`2026-06-25`)
+- [`#378`](https://github.com/StarTrail-org/LEANN/pull/378) docs: Fix typo in README.md (`2026-06-24`)
+
+**jxxghp/MoviePilot** (`12.4k` · 2 merged)
+- [`#8064`](https://github.com/jxxghp/MoviePilot/pull/8064) fix(qbittorrent): confirm priority=0 readback before setting wanted files (`2026-12-24`)
+- [`#7996`](https://github.com/jxxghp/MoviePilot/pull/7996) fix(auth): block unauthorized public agent inference in manual mode (`2026-12-20`)
+
+**bear/parsedatetime** (`713` · 3 merged)
+- [`#605`](https://github.com/bear/parsedatetime/pull/605) Avoid quadratic whitespace backtracking in time range patterns (`2026-12-31`)
+- [`#387`](https://github.com/bear/parsedatetime/pull/387) Remove extra week from numeric week modifiers (`2026-12-24`)
+- [`#386`](https://github.com/bear/parsedatetime/pull/386) Apply modifier sign to numeric year offsets (`2026-12-24`)
+
+**cedya77/aiometadata** (`621` · 1 merged)
+- [`#1003`](https://github.com/cedya77/aiometadata/pull/1003) fix(jellyfin): keep unreleased watchlist films in upcoming (`2026-12-24`)
+
+**shd101wyy/crossnote** (`578` · 1 merged)
+- [`#726`](https://github.com/shd101wyy/crossnote/pull/726) fix(ebook): await removal of downloaded images in finally (`2026-12-20`)
+
+**Siddhant-K-code/agent-trace** (`322` · 7 merged)
+- [`#1078`](https://github.com/Siddhant-K-code/agent-trace/pull/1078) fix(cost): enforce ASCII finite durations and trailing Z/z in parse_since (`2026-12-31`)
+- [`#1077`](https://github.com/Siddhant-K-code/agent-trace/pull/1077) fix(budget-report): validate durations and parse UTC ISO dates in _parse_date (`2027-01-01`)
+- [`#1076`](https://github.com/Siddhant-K-code/agent-trace/pull/1076) fix(lint): validate --since durations and parse UTC ISO dates (`2027-01-01`)
+- [`#880`](https://github.com/Siddhant-K-code/agent-trace/pull/880) feat(redact): redact SendGrid API keys (SG.*.*) (`2026-12-24`)
+- [`#868`](https://github.com/Siddhant-K-code/agent-trace/pull/868) feat(redact): redact HashiCorp Vault tokens (hvs., hvb., hvr.) (`2026-12-24`)
+- [`#867`](https://github.com/Siddhant-K-code/agent-trace/pull/867) feat(redact): redact temporary AWS access key IDs (ASIA*) (`2026-12-23`)
+- [`#866`](https://github.com/Siddhant-K-code/agent-trace/pull/866) fix(sensitive-paths): match slash patterns against absolute paths and URIs (`2026-12-23`)
+
+**NickMonrad/kernel-ai-assistant** (`40` · 3 merged)
+- [`#3355`](https://github.com/NickMonrad/kernel-ai-assistant/pull/3355) fix(#3306): strip bare [System:] leaked note tags from replies (`2027-01-01`)
+- [`#3353`](https://github.com/NickMonrad/kernel-ai-assistant/pull/3353) fix(#3330): strip time-of-day greetings and accept reminder alias keys (`2027-01-01`)
+- [`#3154`](https://github.com/NickMonrad/kernel-ai-assistant/pull/3154) fix(memory): exclude untitled chats from title search (#3151) (`2026-12-25`)
+
+</details>
 
 <details>
 <summary><b>Hackathon &amp; team merges (8)</b></summary>
@@ -79,29 +134,28 @@ Computer Science undergrad at **CHARUSAT University** (**9.71 / 10**, graduating
 </details>
 
 <details>
-<summary><b>Open PRs currently in review (33)</b></summary>
+<summary><b>Open PRs currently in review (34)</b></summary>
 
 <br/>
 
 | Repository | Stars | PRs | Count |
 |:--|--:|:--|--:|
-| [**milind-soni/OpenMausBot**](https://github.com/milind-soni/OpenMausBot) | `33.8k` | [`#11274`](https://github.com/milind-soni/OpenMausBot/pull/11274) | 1 |
-| [**thesysdev/openui**](https://github.com/thesysdev/openui) | `29.0k` | [`#2027`](https://github.com/thesysdev/openui/pull/2027) [`#2073`](https://github.com/thesysdev/openui/pull/2073) | 2 |
+| [**thesysdev/openui**](https://github.com/thesysdev/openui) | `29.4k` | [`#2027`](https://github.com/thesysdev/openui/pull/2027) [`#2073`](https://github.com/thesysdev/openui/pull/2073) | 2 |
 | [**pydantic/pydantic-ai**](https://github.com/pydantic/pydantic-ai) | `22.0k` | [`#19118`](https://github.com/pydantic/pydantic-ai/pull/19118) *(draft)* | 1 |
-| [**livekit/agents**](https://github.com/livekit/agents) | `16.1k` | [`#9359`](https://github.com/livekit/agents/pull/9359) | 1 |
+| [**livekit/agents**](https://github.com/livekit/agents) | `16.2k` | [`#9359`](https://github.com/livekit/agents/pull/9359) | 1 |
 | [**openstatusHQ/openstatus**](https://github.com/openstatusHQ/openstatus) | `9.3k` | [`#3314`](https://github.com/openstatusHQ/openstatus/pull/3314) *(draft)* | 1 |
+| [**intelowlproject/IntelOwl**](https://github.com/intelowlproject/IntelOwl) | `4.9k` | [`#4320`](https://github.com/intelowlproject/IntelOwl/pull/4320) [`#4321`](https://github.com/intelowlproject/IntelOwl/pull/4321) [`#4323`](https://github.com/intelowlproject/IntelOwl/pull/4323) *(draft)* [`#4326`](https://github.com/intelowlproject/IntelOwl/pull/4326) [`#4327`](https://github.com/intelowlproject/IntelOwl/pull/4327) | 5 |
 | [**BuilderIO/micro-agent**](https://github.com/BuilderIO/micro-agent) | `4.3k` | [`#92`](https://github.com/BuilderIO/micro-agent/pull/92) | 1 |
 | [**cisco-ai-defense/skill-scanner**](https://github.com/cisco-ai-defense/skill-scanner) | `3.0k` | [`#375`](https://github.com/cisco-ai-defense/skill-scanner/pull/375) [`#376`](https://github.com/cisco-ai-defense/skill-scanner/pull/376) [`#377`](https://github.com/cisco-ai-defense/skill-scanner/pull/377) [`#389`](https://github.com/cisco-ai-defense/skill-scanner/pull/389) [`#391`](https://github.com/cisco-ai-defense/skill-scanner/pull/391) | 5 |
 | [**tinyfish-io/tinyfish-cookbook**](https://github.com/tinyfish-io/tinyfish-cookbook) | `2.4k` | [`#219`](https://github.com/tinyfish-io/tinyfish-cookbook/pull/219) | 1 |
 | [**tinyfish-io/bigset-oss**](https://github.com/tinyfish-io/bigset-oss) | `1.7k` | [`#123`](https://github.com/tinyfish-io/bigset-oss/pull/123) [`#130`](https://github.com/tinyfish-io/bigset-oss/pull/130) [`#133`](https://github.com/tinyfish-io/bigset-oss/pull/133) | 3 |
 | [**OpenHands/software-agent-sdk**](https://github.com/OpenHands/software-agent-sdk) | `1.6k` | [`#7689`](https://github.com/OpenHands/software-agent-sdk/pull/7689) *(draft)* [`#7692`](https://github.com/OpenHands/software-agent-sdk/pull/7692) *(draft)* [`#7693`](https://github.com/OpenHands/software-agent-sdk/pull/7693) *(draft)* | 3 |
 | [**lastmile-ai/aiconfig**](https://github.com/lastmile-ai/aiconfig) | `1.1k` | [`#1569`](https://github.com/lastmile-ai/aiconfig/pull/1569) | 1 |
-| [**bear/parsedatetime**](https://github.com/bear/parsedatetime) | `713` | [`#582`](https://github.com/bear/parsedatetime/pull/582) [`#605`](https://github.com/bear/parsedatetime/pull/605) | 2 |
+| [**bear/parsedatetime**](https://github.com/bear/parsedatetime) | `713` | [`#582`](https://github.com/bear/parsedatetime/pull/582) [`#614`](https://github.com/bear/parsedatetime/pull/614) [`#615`](https://github.com/bear/parsedatetime/pull/615) | 3 |
 | [**shd101wyy/crossnote**](https://github.com/shd101wyy/crossnote) | `578` | [`#737`](https://github.com/shd101wyy/crossnote/pull/737) [`#738`](https://github.com/shd101wyy/crossnote/pull/738) | 2 |
-| [**Siddhant-K-code/agent-trace**](https://github.com/Siddhant-K-code/agent-trace) | `322` | [`#1076`](https://github.com/Siddhant-K-code/agent-trace/pull/1076) [`#1077`](https://github.com/Siddhant-K-code/agent-trace/pull/1077) [`#1078`](https://github.com/Siddhant-K-code/agent-trace/pull/1078) | 3 |
-| [**NickMonrad/kernel-ai-assistant**](https://github.com/NickMonrad/kernel-ai-assistant) | `40` | [`#3353`](https://github.com/NickMonrad/kernel-ai-assistant/pull/3353) [`#3354`](https://github.com/NickMonrad/kernel-ai-assistant/pull/3354) [`#3355`](https://github.com/NickMonrad/kernel-ai-assistant/pull/3355) | 3 |
-| [**tejaspatel2255/Microsoft-crisisswarm**](https://github.com/tejaspatel2255/Microsoft-crisisswarm) | — | [`#1`](https://github.com/tejaspatel2255/Microsoft-crisisswarm/pull/1) [`#2`](https://github.com/tejaspatel2255/Microsoft-crisisswarm/pull/2) | 2 |
-| [**bolna-ai/build-with-bolna**](https://github.com/bolna-ai/build-with-bolna) | — | [`#19`](https://github.com/bolna-ai/build-with-bolna/pull/19) | 1 |
+| [**NickMonrad/kernel-ai-assistant**](https://github.com/NickMonrad/kernel-ai-assistant) | `40` | [`#3354`](https://github.com/NickMonrad/kernel-ai-assistant/pull/3354) [`#3397`](https://github.com/NickMonrad/kernel-ai-assistant/pull/3397) | 2 |
+| [**bolna-ai/build-with-bolna**](https://github.com/bolna-ai/build-with-bolna) | `—` | [`#19`](https://github.com/bolna-ai/build-with-bolna/pull/19) | 1 |
+| [**tejaspatel2255/Microsoft-crisisswarm**](https://github.com/tejaspatel2255/Microsoft-crisisswarm) | `—` | [`#1`](https://github.com/tejaspatel2255/Microsoft-crisisswarm/pull/1) [`#2`](https://github.com/tejaspatel2255/Microsoft-crisisswarm/pull/2) | 2 |
 
 </details>
 
@@ -167,5 +221,5 @@ Computer Science undergrad at **CHARUSAT University** (**9.71 / 10**, graduating
 <br/>
 
 <div align="center">
-<sub>Updated 2026-12-30 · Anand, India · <a href="mailto:pritptl2412@gmail.com">pritptl2412@gmail.com</a></sub>
+<sub>Updated 2027-01-02 · Anand, India · <a href="mailto:pritptl2412@gmail.com">pritptl2412@gmail.com</a></sub>
 </div>
